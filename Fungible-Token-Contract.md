@@ -28,19 +28,27 @@ Let's follow two users, Alice with account `alice` and Bob with account `bob`, a
        near view ft storage_balance_of '{"account_id": "alice"}'
 
 The response:
-null
-Alice uses 
- to make a view call.
-near view ft storage_balance_bounds
+    
+       null
+
+2. Alice uses [NEAR CLI](https://docs.near.org/docs/tools/near-cli) to make a view call.
+
+       near view ft storage_balance_bounds
+
 As mentioned above, this will show that both min and max are both 2350000000000000000000 yoctoⓃ.
-Alice converts this yoctoⓃ amount to 0.00235 Ⓝ, then calls ft::storage_deposit with this attached deposit. Using NEAR CLI:
-near call ft storage_deposit '' \
-  --accountId alice --amount 0.00235
+
+3. Alice converts this yoctoⓃ amount to 0.00235 Ⓝ, then calls `ft::storage_deposit` with this attached deposit. Using NEAR CLI:
+       
+        near call ft storage_deposit '' \
+            --accountId alice --amount 0.00235
+
 The result:
-{
-  total: "2350000000000000000000",
-  available: "0"
-}
+
+    {
+        total: "2350000000000000000000",
+        available: "0"
+    }
+
 2. Account pays for another account's storage
 Alice wishes to eventually send ft tokens to Bob who is not registered. She decides to pay for Bob's storage.
 High-level explanation
