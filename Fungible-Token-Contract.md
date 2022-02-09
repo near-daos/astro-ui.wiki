@@ -90,6 +90,7 @@ Additionally, Alice will be refunded the 0.0235Ⓝ she attached, because the `st
 Alice decides she doesn't care about her ft tokens and wants to forcibly recover her registration fee. If the contract permits this operation, her remaining ft tokens will either be burned or transferred to another account, which she may or may not have the ability to specify prior to force-closing.
 
 **High-level explanation**
+
 Alice issues a transaction to unregister her account and recover the Ⓝ from her registration fee. She must attach 1 yoctoⓃ, expressed in Ⓝ as .000000000000000000000001.
 
 **Technical calls**
