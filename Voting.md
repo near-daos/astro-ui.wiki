@@ -23,19 +23,24 @@ Available voting actions are:
 
 **CLI examples:**
 
+Vote Approve:
+
     //VoteApprove
     near call near-cli-example.sputnikv2.testnet act_proposal '{"id":0,"action":"VoteApprove"}' --account-id test-account.testnet --gas 100000000000000
 
+Vote Reject:
 
     //VoteReject
     near call near-cli-example.sputnikv2.testnet act_proposal '{"id":0,"action":"VoteReject"}' --account-id test-account.testnet --gas 100000000000000
 
+Vote Remove:
 
     //VoteRemove
     near call near-cli-example.sputnikv2.testnet act_proposal '{"id":0,"action":"VoteRemove"}' --account-id test-account.testnet --gas 100000000000000
 
 
 ### Voting Policy
+
 Who can and who can't vote is defined by the Voting Policy that the DAO council have set up. You can specify Who can vote, How should they vote and what is the quorum required for the decision.
 Here is the example of default Voting Policy from smart contracts:
 // Some code/// Defines default policy:
