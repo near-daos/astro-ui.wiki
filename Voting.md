@@ -16,11 +16,6 @@ Available voting actions are:
 * **Reject** - Reject vote on a proposal in question. When you choose this action you are directed to the near.wallet to verify your action. After which the action goes into effect. If this option gets quorum, the proposal is rejected and the Bond is returned.
 * **Remove** - Remove vote is for the proposals that you believe are invalid. After this action, you will no longer see this proposal in any feed. If this option gets quorum, the proposal is rejected and the Bond is NOT returned.
 
-
-### ASTRO UI:
-
-//todo add a screenshot of Voting results
-
 **CLI examples:**
 
 Vote Approve:
