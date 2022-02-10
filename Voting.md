@@ -1,4 +1,4 @@
-### Voting types
+### Voting Types
 
 Voting is the main purpose of the DAO. Here on Astro our smart contract supports two different Voting systems.
 
@@ -9,7 +9,7 @@ Role Weighted voting - where users of specific groups can hold a specific voting
 And all of that is highly customizable.
 
 
-### Voting process
+### Voting Process
 
 Available voting actions are:
 * **Approve** - This action approves the proposal. When you choose this action you are directed to the near.wallet to verify your action. After which the action goes into effect
@@ -77,7 +77,7 @@ Here is the example of default Voting Policy from smart contracts:
     }
 
 
-### Voting rules
+### Voting Rules
 
 Next rules are used for voting:
 * There is a policy that defines for Payout proposals at different amount how much "YES" votes are required. For non-Payout proposals - it's always 1/2 + 1 of council.
