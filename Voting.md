@@ -25,64 +25,63 @@ Available voting actions are:
 
 Vote Approve:
 
-    //VoteApprove
     near call near-cli-example.sputnikv2.testnet act_proposal '{"id":0,"action":"VoteApprove"}' --account-id test-account.testnet --gas 100000000000000
 
 Vote Reject:
 
-    //VoteReject
     near call near-cli-example.sputnikv2.testnet act_proposal '{"id":0,"action":"VoteReject"}' --account-id test-account.testnet --gas 100000000000000
 
 Vote Remove:
 
-    //VoteRemove
     near call near-cli-example.sputnikv2.testnet act_proposal '{"id":0,"action":"VoteRemove"}' --account-id test-account.testnet --gas 100000000000000
 
 
 ### Voting Policy
 
 Who can and who can't vote is defined by the Voting Policy that the DAO council have set up. You can specify Who can vote, How should they vote and what is the quorum required for the decision.
+
 Here is the example of default Voting Policy from smart contracts:
-// Some code/// Defines default policy:
-///     - everyone can add proposals
-///     - group consisting of the call can do all actions, consists of caller.
-///     - non token weighted voting, requires 1/2 of the group to vote
-///     - proposal & bounty bond is 1N
-///     - proposal & bounty forgiveness period is 1 day
-fn default_policy(council: Vec<AccountId>) -> Policy {
-    Policy {
-        roles: vec![
-            RolePermission {
-                name: "all".to_string(),
-                kind: RoleKind::Everyone,
-                permissions: vec!["*:AddProposal".to_string()].into_iter().collect(),
-                vote_policy: HashMap::default(),
-            },
-            RolePermission {
-                name: "council".to_string(),
-                kind: RoleKind::Group(council.into_iter().collect()),
-                // All actions except RemoveProposal are allowed by council.
-                permissions: vec![
-                    "*:AddProposal".to_string(),
-                    "*:VoteApprove".to_string(),
-                    "*:VoteReject".to_string(),
-                    "*:VoteRemove".to_string(),
-                    "*:Finalize".to_string(),
-                ]
-                .into_iter()
-                .collect(),
-                vote_policy: HashMap::default(),
-            },
-        ],
-        default_vote_policy: VotePolicy::default(),
-        proposal_bond: U128(10u128.pow(24)),
-        proposal_period: WrappedDuration::from(1_000_000_000 * 60 * 60 * 24 * 7),
-        bounty_bond: U128(10u128.pow(24)),
-        bounty_forgiveness_period: WrappedDuration::from(1_000_000_000 * 60 * 60 * 24),
+
+    // Some code/// Defines default policy:
+    ///     - everyone can add proposals
+    ///     - group consisting of the call can do all actions, consists of caller.
+    ///     - non token weighted voting, requires 1/2 of the group to vote
+    ///     - proposal & bounty bond is 1N
+    ///     - proposal & bounty forgiveness period is 1 day
+    fn default_policy(council: Vec<AccountId>) -> Policy {
+        Policy {
+            roles: vec![
+                RolePermission {
+                    name: "all".to_string(),
+                    kind: RoleKind::Everyone,
+                    permissions: vec!["*:AddProposal".to_string()].into_iter().collect(),
+                    vote_policy: HashMap::default(),
+                },
+                RolePermission {
+                    name: "council".to_string(),
+                    kind: RoleKind::Group(council.into_iter().collect()),
+                    // All actions except RemoveProposal are allowed by council.
+                    permissions: vec![
+                        "*:AddProposal".to_string(),
+                        "*:VoteApprove".to_string(),
+                        "*:VoteReject".to_string(),
+                        "*:VoteRemove".to_string(),
+                        "*:Finalize".to_string(),
+                    ]
+                    .into_iter()
+                    .collect(),
+                    vote_policy: HashMap::default(),
+                },
+            ],
+            default_vote_policy: VotePolicy::default(),
+            proposal_bond: U128(10u128.pow(24)),
+            proposal_period: WrappedDuration::from(1_000_000_000 * 60 * 60 * 24 * 7),
+            bounty_bond: U128(10u128.pow(24)),
+            bounty_forgiveness_period: WrappedDuration::from(1_000_000_000 * 60 * 60 * 24),
+        }
     }
-}
-​
-Voting rules
+
+### Voting rules
 Next rules are used for voting:
 There is a policy that defines for Payout proposals at different amount how much "YES" votes are required. For non-Payout proposals - it's always 1/2 + 1 of council.
 If there is 0 "NO" votes and given "YES" votes - the expiration date updates to current time + cooldown time.
