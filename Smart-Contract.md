@@ -46,6 +46,7 @@ Voting policy is a list of amounts and number or percentage of votes required. W
 ### Astro DAO and Sputnik DAO Smart contracts:
 
 Astro (Sputnik-v2): [https://github.com/near-daos/sputnik-dao-contract/tree/main/sputnikdao2](https://github.com/near-daos/sputnik-dao-contract/tree/main/sputnikdao2)
+
 ​
 Sputnik DAO: //TODO:
 ​
