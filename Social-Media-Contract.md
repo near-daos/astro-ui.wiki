@@ -13,6 +13,7 @@ Let's follow a user, Alice with account `alice`, as she interacts with `social` 
 1. Attempting to take action which exceeds paid-for storage; increasing storage deposit
 1. Removing storage and reclaiming excess deposit
 
+
 ## 1. Account registers with social
 
 **High-level explanation**
@@ -34,6 +35,7 @@ The result:
     }
 
 Here we see that she has deposited 0.1Ⓝ and that 0.00235 of it has been used to register her account, and is therefore locked by the contract. The rest is available to facilitate interaction with the contract, but could also be withdrawn by Alice by using `storage_withdraw`.
+
 
 ## 2. Unnecessary attempt to re-register using registration_only param
 
@@ -58,6 +60,7 @@ The result:
 Additionally, Alice will be refunded the extra 0.1Ⓝ that she just attached. This makes it easy for other contracts to always attempt to register users while performing batch transactions without worrying about errors or lost deposits.
 
 Note that if Alice had not included `registration_only`, she would have ended up with a total of 0.2Ⓝ.
+
 
 ## 3. Account increases storage deposit
 
@@ -88,6 +91,7 @@ The result:
     }
 
 3. Alice tries the initial `near call social post` call again. It works.
+
 
 ## 4. Removing storage and reclaiming excess deposit
 
