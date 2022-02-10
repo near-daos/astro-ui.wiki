@@ -81,20 +81,20 @@ Here is the example of default Voting Policy from smart contracts:
         }
     }
 
-### Voting rules
-Next rules are used for voting:
-There is a policy that defines for Payout proposals at different amount how much "YES" votes are required. For non-Payout proposals - it's always 1/2 + 1 of council.
-If there is 0 "NO" votes and given "YES" votes - the expiration date updates to current time + cooldown time.
-If there is at least 1 "NO" then MAX_VOTE of "YES" votes is required.
-If there is MAX_VOTE "NO" votes - the proposal gets rejected and bond not returned
 
-    If there is no super majority and time to withdraw have passed - proposal fails and the bond gets returned.
+### Voting rules
+
+Next rules are used for voting:
+* There is a policy that defines for Payout proposals at different amount how much "YES" votes are required. For non-Payout proposals - it's always 1/2 + 1 of council.
+* If there is 0 "NO" votes and given "YES" votes - the expiration date updates to current time + cooldown time.
+* If there is at least 1 "NO" then MAX_VOTE of "YES" votes is required.
+* If there is MAX_VOTE "NO" votes - the proposal gets rejected and bond not returned.
+* If there is no super majority and time to withdraw have passed - proposal fails and the bond gets returned.
 
 For example, voting policy:
-[(0, NumOrRation::Ration(1, 2))] -- meaning that for any amount or vote MAX_VOTE = 1/2 + 1 is used.
-
-    [(100, NumOrRation::Number(2)), (10000000, NumOrRation::Ration(2, 3))] -- if amount is below 100 - 2 votes is enough within grace period. Otherwise MAX_VOTE = 2/3 + 1 to pass any larger proposal or add/remove council members.
+* `[(0, NumOrRation::Ration(1, 2))]` -- meaning that for any amount or vote MAX_VOTE = 1/2 + 1 is used.
+* `[(100, NumOrRation::Number(2)), (10000000, NumOrRation::Ration(2, 3))]` -- if amount is below 100 - 2 votes is enough within grace period. Otherwise MAX_VOTE = 2/3 + 1 to pass any larger proposal or add/remove council members.
 
 Specific examples:
 
-    If there are 2 councils, with default policy of 50%: proposal needs both of them to vote YES to "Succeed" or both of them to vote NO to be "Rejected". If they vote differently, the vote will be considered "Fail" and bondwill be returned back to proposer.
+If there are 2 councils, with default policy of 50%: proposal needs both of them to vote YES to "Succeed" or both of them to vote NO to be "Rejected". If they vote differently, the vote will be considered "Fail" and `bond` will be returned back to proposer.
