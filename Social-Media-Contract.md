@@ -99,12 +99,12 @@ Assumption: Alice has more deposited than she is using.
 
 **High-level explanation**
 
-Alice views her storage balance and sees that she has extra.
-Alice withdraws her excess deposit.
+1. Alice views her storage balance and sees that she has extra.
+2. Alice withdraws her excess deposit.
 
 **Technical calls**
 
-Alice queries `social::storage_balance_of({ "account_id": "alice" })`.
+1. Alice queries `social::storage_balance_of({ "account_id": "alice" })`.
 
 With NEAR CLI:
 
@@ -117,7 +117,7 @@ Response:
       available: '100100000000000000000000'
     }
 
-Alice calls `storage_withdraw` with a 1 yoctoⓃ deposit. NEAR CLI command:
+2. Alice calls `storage_withdraw` with a 1 yoctoⓃ deposit. NEAR CLI command:
 
     near call social storage_withdraw \
       '{"amount": "100100000000000000000000"}' \
