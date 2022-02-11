@@ -5,6 +5,6 @@
 * [Idea](AstroDAO-App#idea)
 * [Try it out](AstroDAO-App#try-it-out)
 
-# [AstroDAO App](AstroDAO-App)
-###   [Desciption](AstroDAO-App#description)
-###   [Desciption](AstroDAO-App#description)
+# [Tech Stack](Tech-Stack)
+###   [Desciption](Tech Stack#description)
+###   [Desciption](Tech Stack#description)
