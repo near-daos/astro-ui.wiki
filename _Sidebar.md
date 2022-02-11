@@ -73,7 +73,7 @@
       4. [Removing storage and reclaiming excess deposit](Social-Media-Contract#4-removing-storage-and-reclaiming-excess-deposit)
 
 ## Processes
-* [Transaction](Transaction)
+[Transaction](Transaction)
   * [Transaction Processing]()
     * [Transaction](Transaction#transaction)
     * [Action](Transaction#action)
@@ -103,7 +103,7 @@
 
 
 ## Tips and Tricks
-* [Use Cases](Use-cases)
+[Use Cases](Use-cases)
   * [Why start a DAO?](Use-cases#why-start-a-dao)
 
 
