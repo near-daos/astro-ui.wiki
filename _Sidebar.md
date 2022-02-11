@@ -1,6 +1,6 @@
 # Table of contents
 
-# Astro App
+## Astro App
 [AstroDAO App](AstroDAO-App)
 * [What is Astro?](AstroDAO-App#what-is-astro)
 * [Idea](AstroDAO-App#idea)
