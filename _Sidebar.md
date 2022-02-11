@@ -126,8 +126,8 @@
   * [Examples](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI#examples)
   * [Initial setup](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI#initial-setup)
 
-* []()
-* []()
-* []()
-* []()
+[Gas](Gas)
+* [Thinking in gas](https://github.com/near-daos/astro-ui/wiki/Gas#thinking-in-gas)
+* [What's the price of gas right now?](https://github.com/near-daos/astro-ui/wiki/Gas#whats-the-price-of-gas-right-now)
 
+[Bond](Bond)
