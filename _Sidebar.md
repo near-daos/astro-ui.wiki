@@ -25,7 +25,13 @@
 * [Near wallet connected "users"](https://github.com/near-daos/astro-ui/wiki/Users#near-wallet-connected-users)
 * [Members of a DAO](https://github.com/near-daos/astro-ui/wiki/Users#members-of-a-dao)
 
-[Groups] (https://github.com/near-daos/astro-ui/wiki/Groups)
+[Groups](Groups)
+* [Why group members?](https://github.com/near-daos/astro-ui/wiki/Groups#why-group-members)
+* [Creating a group](https://github.com/near-daos/astro-ui/wiki/Groups#creating-a-group)
+
+
+* []()
+* []()
 * []()
 * []()
 * []()
