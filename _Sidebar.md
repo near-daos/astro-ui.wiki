@@ -85,11 +85,49 @@
     * [Finality](https://github.com/near-daos/astro-ui/wiki/Transaction#finality)
 
 [Voting](Voting)
+* [Voting Types](https://github.com/near-daos/astro-ui/wiki/Voting#voting-types)
+* [Voting Process](https://github.com/near-daos/astro-ui/wiki/Voting#voting-process)
+* [Voting Policy](https://github.com/near-daos/astro-ui/wiki/Voting#voting-policy)
+* [Voting Rules](https://github.com/near-daos/astro-ui/wiki/Voting#voting-rules)
+
+[Completing a Bounty](https://github.com/near-daos/astro-ui/wiki/Completing-a-Bounty)
+* [Claiming bounty](https://github.com/near-daos/astro-ui/wiki/Completing-a-Bounty#claiming-bounty)
+* [Completing a bounty claim](https://github.com/near-daos/astro-ui/wiki/Completing-a-Bounty#completing-a-bounty-claim)
+* [Completing a Bounty](https://github.com/near-daos/astro-ui/wiki/Completing-a-Bounty#completing-a-bounty)
+
+[Lockup Contracts Delegation](https://github.com/near-daos/astro-ui/wiki/Lockup-Contracts-Delegation)
+* [Deposit and stake the tokens](https://github.com/near-daos/astro-ui/wiki/Lockup-Contracts-Delegation#deposit-and-stake-the-tokens)
+* [Unstake and withdraw your lockup tokens](https://github.com/near-daos/astro-ui/wiki/Lockup-Contracts-Delegation#unstake-and-withdraw-your-lockup-tokens)
+* [Staking Pool Delegation](https://github.com/near-daos/astro-ui/wiki/Lockup-Contracts-Delegation#staking-pool-delegation)
+
+[Search](Search)
+* [How to start Search](https://github.com/near-daos/astro-ui/wiki/Search#how-to-start-search)
+
+
+# Tips and Tricks
+* [Use Cases](https://github.com/near-daos/astro-ui/wiki/Use-cases)
+  * [Why start a DAO?](https://github.com/near-daos/astro-ui/wiki/Use-cases#why-start-a-dao)
+
+
+# Ecosystem
+[NEAR](NEAR)
+* [What is a blockchain](https://github.com/near-daos/astro-ui/wiki/NEAR#what-is-a-blockchain)
+* [What is NEAR blockchain?](https://github.com/near-daos/astro-ui/wiki/NEAR#what-is-near-blockchain)
+* [Why NEAR?](https://github.com/near-daos/astro-ui/wiki/NEAR#why-near)
+
+[Smart Contract](https://github.com/near-daos/astro-ui/wiki/Smart-Contract)
+* [How Smart Contracts Work](https://github.com/near-daos/astro-ui/wiki/Smart-Contract#how-smart-contracts-work)
+* [Sputnik DAO Contracts](https://github.com/near-daos/astro-ui/wiki/Smart-Contract#sputnik-dao-contracts)
+* [Astro DAO and Sputnik DAO Smart contracts](https://github.com/near-daos/astro-ui/wiki/Smart-Contract#astro-dao-and-sputnik-dao-smart-contracts)
+
+[NEAR CLI](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI)
+* [Astro NEAR CLI Guide](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI#astro-near-cli-guide)
+  * [General info](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI#general-info)
+  * [Examples](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI#examples)
+  * [Initial setup](https://github.com/near-daos/astro-ui/wiki/NEAR-CLI#initial-setup)
+
 * []()
 * []()
 * []()
 * []()
-* []()
-* []()
-* []()
-* []()
+
