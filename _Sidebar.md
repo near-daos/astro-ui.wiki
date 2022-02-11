@@ -1,9 +1,9 @@
 # Table of contents
 
 # [AstroDAO App](AstroDAO-App)
-* [What is Astro?](#what-is-astro)
-* [Idea](#idea)
-* [Try it out](#try-it-out)
+* [What is Astro?](AstroDAO-App#what-is-astro)
+* [Idea](AstroDAO-App#idea)
+* [Try it out](AstroDAO-App#try-it-out)
 
 # [AstroDAO App](AstroDAO-App)
 ###   [Desciption](AstroDAO-App#description)
