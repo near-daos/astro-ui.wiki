@@ -1,6 +1,4 @@
-# Table of contents
-
-### Astro App
+## Astro App
 [AstroDAO App](AstroDAO-App)
 * [What is Astro?](AstroDAO-App#what-is-astro)
 * [Idea](AstroDAO-App#idea)
@@ -15,7 +13,7 @@
 
 [Architecture](Architecture)
 
-# Entities
+## Entities
 [DAOs](DAOs)
 * [What is a DAO](DAOs#what-is-a-dao)
 * [What do you need to create DAO?](DAOs#what-do-you-need-to-create-dao)
@@ -74,7 +72,7 @@
       3. [Account increases storage deposit](Social-Media-Contract#3-account-increases-storage-deposit)
       4. [Removing storage and reclaiming excess deposit](Social-Media-Contract#4-removing-storage-and-reclaiming-excess-deposit)
 
-# Processes
+## Processes
 * [Transaction](Transaction)
   * [Transaction Processing]()
     * [Transaction](Transaction#transaction)
@@ -104,12 +102,12 @@
 * [How to start Search](Search#how-to-start-search)
 
 
-# Tips and Tricks
+## Tips and Tricks
 * [Use Cases](Use-cases)
   * [Why start a DAO?](Use-cases#why-start-a-dao)
 
 
-# Ecosystem
+## Ecosystem
 [NEAR](NEAR)
 * [What is a blockchain](NEAR#what-is-a-blockchain)
 * [What is NEAR blockchain?](NEAR#what-is-near-blockchain)
