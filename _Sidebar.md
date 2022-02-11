@@ -84,5 +84,12 @@
     * [Transaction Status](https://github.com/near-daos/astro-ui/wiki/Transaction#transaction-status)
     * [Finality](https://github.com/near-daos/astro-ui/wiki/Transaction#finality)
 
+[Voting](Voting)
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 * []()
 * []()
