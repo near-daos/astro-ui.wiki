@@ -29,7 +29,17 @@
 * [Why group members?](https://github.com/near-daos/astro-ui/wiki/Groups#why-group-members)
 * [Creating a group](https://github.com/near-daos/astro-ui/wiki/Groups#creating-a-group)
 
+[Proposals](Proposals)
+* [Proposal Types](https://github.com/near-daos/astro-ui/wiki/Proposals#proposal-types)
+* [Bonds and Grace period](https://github.com/near-daos/astro-ui/wiki/Proposals#bonds-and-grace-period)
+  * [Bonds](https://github.com/near-daos/astro-ui/wiki/Proposals#bonds)
+  * [Grace period](https://github.com/near-daos/astro-ui/wiki/Proposals#grace-period)
 
+* []()
+* []()
+* []()
+* []()
+* []()
 * []()
 * []()
 * []()
