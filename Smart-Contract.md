@@ -48,5 +48,4 @@ Voting policy is a list of amounts and number or percentage of votes required. W
 Astro (Sputnik-v2): [https://github.com/near-daos/sputnik-dao-contract/tree/main/sputnikdao2](https://github.com/near-daos/sputnik-dao-contract/tree/main/sputnikdao2)
 
 ​
-Sputnik DAO: //TODO:
-​
+Sputnik DAO: [Sputnik DAO 2 Repo](https://github.com/near-daos/sputnik-dao-contract/tree/feat/enchance-contract-v2-readme/sputnikdao2) 
